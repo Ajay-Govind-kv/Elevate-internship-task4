@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Viewport meta tag: makes the page use the device width instead of a zoomed-out desktop width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spoke &amp; Co. Bike Repair</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top">Spoke &amp; Co.</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="menu-button" aria-label="Toggle menu"
+        >Menu</label
+      >
+      <nav class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Your bike, fixed the same day.</h1>
+          <p>
+            Brakes, gears, punctures and full tune-ups from a neighbourhood
+            workshop. Drop it off before 10 and ride it home by 6.
+          </p>
+          <a class="button" href="#contact">Book a repair</a>
+        </div>
+        <img
+          src="workshop.svg"
+          alt="Illustration of a bicycle on a repair stand"
+        />
+      </section>
+
+      <section id="services" class="columns">
+        <article>
+          <h2>Quick fixes</h2>
+          <p>
+            Flat tyres, slipping chains and squeaky brakes sorted while you
+            wait.
+          </p>
+        </article>
+        <article>
+          <h2>Full tune-up</h2>
+          <p>
+            Gears indexed, wheels trued, bearings checked and everything
+            cleaned.
+          </p>
+        </article>
+        <article>
+          <h2>Custom builds</h2>
+          <p>Tell us how you ride and we will build a bike around it.</p>
+        </article>
+      </section>
+
+      <section id="pricing" class="pricing">
+        <h2>Pricing</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Time</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Puncture repair</td>
+                <td>20 min</td>
+                <td>₹150</td>
+              </tr>
+              <tr>
+                <td>Brake adjustment</td>
+                <td>30 min</td>
+                <td>₹250</td>
+              </tr>
+              <tr>
+                <td>Gear tuning</td>
+                <td>45 min</td>
+                <td>₹350</td>
+              </tr>
+              <tr>
+                <td>Full tune-up</td>
+                <td>4 hours</td>
+                <td>₹1,200</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Visit the workshop</h2>
+        <p>
+          12 Church Street, Bengaluru. Open Monday to Saturday, 9 am to 7 pm.
+        </p>
+      </section>
+    </main>
+
+    <footer><p>&copy; 2026 Spoke &amp; Co.</p></footer>
+  </body>
+</html>
